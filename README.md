@@ -1,1 +1,2 @@
 # Data-Science-and-Analysis-Project-using-Pandas
+This project focuses on cleaning and preprocessing CSV datasets using Python Pandas. It includes importing CSV files, exploring dataset structures, identifying missing values, handling null entries, removing duplicate records, correcting inconsistent data, renaming columns, changing data types, and filtering rows. The objective is to transform raw CSV data into clean, organized, and structured datasets ready for further analysis. Tools used include Python, Pandas, and Jupyter Notebook.
